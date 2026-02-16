@@ -1,0 +1,14 @@
+{
+  "id": "classic",
+  "name": "Classic",
+  "backgroundColor": "#050711",
+  "sprites": {
+    "pacman": "/themes/classic/sprites/pacman.svg",
+    "ghost": "/themes/classic/sprites/ghost.svg",
+    "ghostFrightened": "/themes/classic/sprites/ghost-frightened.svg",
+    "wall": "/themes/classic/sprites/wall.svg",
+    "pellet": "/themes/classic/sprites/pellet.svg",
+    "powerPellet": "/themes/classic/sprites/power-pellet.svg"
+  },
+  "audio": {}
+}
